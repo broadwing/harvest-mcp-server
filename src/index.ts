@@ -430,6 +430,8 @@ class HarvestServer {
                   notes: e.notes,
                   project: e.project.name,
                   task: e.task.name,
+                  user: e.user,
+                  billable: e.billable
                 })), null, 2),
               },
             ],

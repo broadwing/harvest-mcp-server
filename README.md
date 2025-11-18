@@ -1,5 +1,9 @@
 # Harvest Natural Language Time Entry MCP Server
 
+Forked from: https://github.com/adrian-dotco/harvest-mcp-server
+
+Changes: Added user and billability information to list_entries tool.
+
 An MCP server that lets you log Harvest time entries using natural language, including special handling for leave requests. This server makes time tracking more intuitive by understanding natural language inputs and automatically handling common scenarios like leave requests.
 
 <a href="https://glama.ai/mcp/servers/u2bir05hxy">
