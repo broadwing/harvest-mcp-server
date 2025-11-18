@@ -55,7 +55,29 @@ node build/setup.js
    - Standard work day hours (default: 7.5)
    - Timezone (default: Australia/Perth)
 
-6. Restart Claude desktop app
+6. Configure the MCP Server in `%appdata%/Claude/claude_desktop_config.json`:
+```json
+{
+  "mcpServers": {
+    "harvest_mcp_server": {
+      "command": "node",
+      "args": [
+        "Path to repo\\harvest-mcp-server\\build\\index.js"
+      ],
+      "env": {
+        "HARVEST_ACCESS_TOKEN": "YOUR HARVEST ACCESS TOKEN",
+        "HARVEST_ACCOUNT_ID": "YOUR HARVEST ACCOUNT ID",
+        "STANDARD_WORK_DAY_HOURS": "7.5",
+        "TIMEZONE": "America/New_York"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+7. Restart Claude desktop app
 
 That's it! You can now use natural language time tracking in Claude.
 
